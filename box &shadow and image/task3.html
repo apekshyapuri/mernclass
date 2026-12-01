@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>button</title>
     <style>
+
+        .group{
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+
+        }
         button{
             height: 60px;
             width: 300px;
@@ -15,9 +22,64 @@
             font-size: large;
             border: none;
         }
+
+        .sub{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .fee{
+            display: flex;
+            justify-content: space-between;
+        }
+        .total{
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            align-items: center; 
+        }
+        .amt{
+            color: orangered;
+            font-weight: bolder;
+            font-size: 20px;
+
+        }
+
+        .continue{
+            display: flex;
+            justify-content: center;
+        }
     </style>
 </head>
 <body>
+    <div class="group">
+        <div class="summary">
+       <h2>     Order Summery</h2>
+        </div>
+
+
+        <div class="sub">
+            <span>Subtotal</span>
+            <b>Rs.2400</b>
+
+        </div>
+        <div class="fee">
+            <span>Delivery Fee</span>
+            <b>Rs. 100</b>
+        </div>
+
+        <div class="total">
+            <span>Total</span>
+            <p class="amt">Rs.2500</p>
+        </div>
+
+      
+
+  
     <button>Proceed to Checkout</button>
+
+   <div class="continue">Continue Shopping</div>
+
+      </div>
 </body>
 </html>
