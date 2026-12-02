@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            background-color: rgb(6, 6, 55);
+            color: white;
+
+        }
+
+        body{
+        /* background-color: white; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .group{
+             background-color: rgb(6, 6, 55);
+            
+            width: 400px;
+            border: 1px solid ;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 2px 4px 4px 6px black;
+        }
+.hi{
+    display: flex;
+   flex-direction: column;
+   justify-content: center;
+   /* align-items: center; */
+   margin-bottom: 20px;
+}
+
+input{
+    border: 1px solid whitesmoke;
+    height: 20px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.a{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+button{
+    height: 40px;
+    width: 80%;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 40px 10px 40px;
+    border-radius: 20px;
+    background-color: cadetblue;
+    cursor: pointer;
+
+}
+
+.link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    </style>
+</head>
+<body>
+    <div class="group">
+        <div class="a">
+       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle preview-icon"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+  
+    <h2>Welcome Back</h2>
+    <p>Login to access your account</p>
+    </div>
+
+    <form>
+        
+
+        <div class="email hi">
+            <label for="Email">Email</label>
+            <input type="email" id="Email" placeholder="Johndoe@gmail.com">
+        </div>
+
+        <div class="password hi">
+            <label for="Password">Password</label>
+            <input type="password" id="Password" placeholder="Enter your password">
+        </div>
+<button>Sign in</button>
+          </form>
+<p class="link">
+<a href="/chiya.html">Already have an account?Login</a>
+</p>
+  
+      </div>
+</body>
+</html>

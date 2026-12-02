@@ -23,7 +23,7 @@
         }
         .group{
              background-color: rgb(6, 6, 55);
-            height: 400px;
+            
             width: 400px;
             border: 1px solid ;
             display: flex;
@@ -45,7 +45,7 @@ input{
     border: 1px solid whitesmoke;
     height: 20px;
     border-radius: 10px;
-    padding: 10px;
+    padding: 10px 10px 10px 30px;
 }
 .a{
     display: flex;
@@ -73,6 +73,19 @@ button{
     align-items: center;
     justify-content: center;
 }
+
+ form svg{
+    position: absolute;
+   
+    bottom: 10px;
+    left: 3px;
+   
+}
+
+form div{
+    position: relative;
+     /* border: 2px solid red; */
+}
     </style>
 </head>
 <body>
@@ -87,16 +100,19 @@ button{
     <form>
         <div class="name hi">
          <label for="Fullname">Full Name</label>
+         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user preview-icon"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
         <input type="text" id="Fullname" placeholder="John Doe">
         </div>
 
         <div class="email hi">
             <label for="Email">Email</label>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail preview-icon"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
             <input type="email" id="Email" placeholder="Johndoe@gmail.com">
         </div>
 
         <div class="password hi">
             <label for="Password">Password</label>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-key-round preview-icon"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
             <input type="password" id="Password" placeholder="Enter your password">
         </div>
 <button>Create Account</button>

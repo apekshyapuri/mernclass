@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome back</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.group{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+border: 1px solid blue;
+gap: 30px;
+width: 300px;
+
+}
+
+input{
+    border: 1px solid whitesmoke;
+    height: 20px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.q{
+    display: flex;
+    /* align-items: center;
+    justify-content: center; */
+    flex-direction: column;
+    ;
+}
+
+.a{
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+}
+    </style>
+</head>
+<body>
+
+     <div class="group">
+        <div class="a">
+       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle preview-icon"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+  
+    <h2>Welcome Back</h2>
+    <p>Login to access your account</p>
+    </div>
+<form>
+    <div class="email q">
+        <label for="Email">Email</label>
+        <input type="email" id="Email" placeholder="Enter your email">
+    </div>
+
+    <div class="password q">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password">
+    </div>
+    <button>Sign in</button>
+    </form>
+<a href="">Don't have an account? Sign up</a>
+    </div>
+</body>
+</html>
