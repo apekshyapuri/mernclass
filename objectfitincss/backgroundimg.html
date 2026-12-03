@@ -1,21 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=\, initial-scale=1.0">
     <title>background image</title>
     <style>
-        .container{
+        .container {
             height: 100vh;
             border: 2px solid black;
             background-image: url('/objectfitincss/NP-en-20261123-TRIFECTA-perspective_2899f426-fbb9-4b5f-939f-579dbe99ce89_large.jpg');
             color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
         }
+
+
+
+
+        .logo {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 90%;
+            margin: 30px;
+            color: red;
+            font-size: 20px;
+            font-weight: bolder;
+        }
+
+        .sign{
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            height: 30px;
+            width: 70px;
+            border: none;
+            border-radius: 10px;
+        }
+        .intro{
+            width: 80%;
+            font-weight: bolder;
+         font-size: 20px;
+            /* border: 2px solid red; */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+            margin-top:30px ;
+
+        }
+
+        p{
+            line-height: 7px;
+        }
+
+        .br{
+         text-align: center;
+        }
+        
+        input{
+           height: 20px;
+           width: 180px;
+           padding: 10px;
+           border-radius: 7px;
+           border: none;
+           background-color: black;
+           opacity: 95%;
+            }
+            .start{
+                height: 40px;
+                background-color: red;
+                width: 120px;
+                color: whitesmoke;
+                font-weight: bolder;
+                font-size: large;
+                border-radius: 7px;
+                border: none;
+            }
+            p{
+                margin-top: 20px;
+            }
+
     </style>
 </head>
+
 <body>
     <div class="container">
-        Hello hello
+        <div class="logo">
+            <h3>NETFLIX</h3>
+            <button class="sign">Sign In</button>
+        </div>
+
+        <div class="intro">
+            <h2>Unlimited movies, TV <br class="br">shows, and more</h2>
+            <p>Starts at USD 2.99. Cancel anytime.</p>
+            <p>Ready to watch?Enter your email to create or restart your membership.</p>
+
+        </div>
+
+        <div class="email">
+            <label for="Email"></label>
+            <input type="email" id="email" placeholder="Email address">
+            <Button class="start">Get Started</Button>
+        </div>
     </div>
 </body>
+
 </html>

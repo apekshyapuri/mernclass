@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>background image</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+      }
+      .container {
+        height: 100vh;
+        border: 2px solid black;
+        background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/d7d7e0ca-4d20-4cae-b8b0-5c398857c082/web/NP-en-20261130-TRIFECTA-perspective_463f542f-3831-4e84-bf0f-b45a17004cd9_large.jpg");
+        /* background-color: grey; */
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        color: white;
+        padding: 20px;
+      }
+
+      button {
+        background-color: red;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 80%;
+      }
+      h1 {
+        font-size: 3.5rem;
+        line-height: 50px;
+      }
+
+      h4 {
+        font-size: 22px;
+      }
+
+      .first{
+        text-align: center;
+        width: 57%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      form{
+        display: flex;
+        gap: 5px;     
+        width: 60%;
+        justify-content: center;
+        align-items: center
+        ;
+        margin-top: 10px;
+    
+    }
+
+      form input{
+        padding: 15px 20px;
+        background-color: rgb(132, 130, 130,0.5);
+        border: 2px solid white;
+        border-radius: 10px;
+        width: 50%;
+        color: black;
+        outline: none;
+        font-size: 22px;
+      }
+
+      form button{
+        padding: 20px 50px;
+      }
+
+      input::placeholder{
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <img src="/day-15-flex-box/netflix-logo.svg" alt="" height="40" />
+        <button>Sign In</button>
+      </nav>
+
+      <div class="content">
+        <div class="first">
+          <h1>Unlimited movies, TV shows, and more</h1>
+          <h4>Starts at USD 2.99. Cancel anytime.</h4>
+          <p>
+            Ready to watch? Enter your email to create or restart your
+            membership.
+          </p>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Email Address">
+
+            <button>Get Started</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
