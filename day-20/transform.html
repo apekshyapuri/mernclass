@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+
+         
+        .box{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+            /* transform: rotate(40deg,); */
+            /* transform: scale(0.3); */
+            /* transform: translate(50px,100px);
+        */
+        transition-property: all;
+        transition-duration: 2s;
+        /* transition-delay: 2s; */
+        transition-timing-function: ease-in-out;
+
+
+        /* all in one  */
+        transition: all 0.4s ease-in-out;
+        }
+        .box:hover{
+            transform: scale(1.2);
+        }
+    
+    </style>
+</head>
+<body>
+    <!-- 
+    rotate,
+    scale,
+    translate -->
+    <div class="box"></div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .group{
+            /* border: 2px solid black; */
+            width: 160px;
+            box-shadow: 5px 5px 10px grey;
+            border-radius: 10px;
+            padding: 10px;
+         
+
+        }
+
+        .image{
+            cursor: pointer;
+               overflow: hidden;
+            
+        }
+        
+        img{
+         width: 100%; 
+         object-fit: cover; 
+         transition-property: all;
+         transition-duration: 1s;
+         transition-timing-function: ease-in-out;
+         
+        }
+        img:hover{
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+    <div class="group">
+        <div class="image">
+            <img src="/day-1 html/fish image.jpg" alt="" height="100px">
+        </div>
+        <div class="contant">
+            <p>Fire and Ice Pizzeria - Thamel</p>
+        </div>
+    </div>
+</body>
+</html>

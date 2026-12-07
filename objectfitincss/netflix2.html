@@ -69,11 +69,21 @@
         background-color: rgb(253, 253, 253,0.4);
       }
       form{
-        width: 50%;
+        width: min(600px, 90%);
         display: flex;
         gap: 5px;
         margin-top: 10px;
       }
+
+      @media (max-width: 500px){
+        form{
+          display: flex;
+          flex-direction: column;
+        }
+      }
+
+        
+      
 
      .form button{
         background-color: red;
@@ -97,6 +107,146 @@
         position: relative;
         z-index: 10;
       }
+       *{
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          
+        }
+        .card{
+            position: relative;
+            margin: 20px;
+        }
+        img{
+            border-radius: 10px;
+        }
+
+        .number{
+            font-size: 6rem;
+            font-weight: bold;
+            position: absolute;
+            /* top: 0; */
+            color: aliceblue;
+            bottom: 40px;
+            left: -10px;
+            -webkit-text-stroke: 5px black;
+        }
+
+        .cards {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+    overflow: auto;
+}
+
+.card {
+    position: relative;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.number {
+    font-size: 6rem;
+    font-weight: bold;
+    position: absolute;
+    bottom: 10px;
+    left: -15px;
+    color: white;
+    -webkit-text-stroke: 3px black;
+}
+
+.cards::-webkit-scrollbar {
+    display: none;
+}
+.trending {
+    background-color: black;
+    padding: 30px 0;
+}
+.trending h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.reason {
+    background-color: black;
+    padding: 40px 8%;
+    width: 90%;
+}
+
+@media (max-width:600px) {
+  .reason{
+       width: min(600px, 90%);
+        display: flex;
+        gap: 5px;
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+    }
+      @media (max-width: 500px){
+        .reason{
+          display: flex;
+          flex-direction: column;
+        }
+      }
+  
+
+.reason h3 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+.reason-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.reason-card {
+    background: rgb(18, 18, 71);
+    border-radius: 20px;
+    padding: 25px;
+    min-height: 400px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.reason-card h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    margin-top: 30px;
+}
+
+.reason-card p {
+    font-size: 18px;
+    color: #c5c5d0;
+    line-height: 1.4;
+}
+
+.question p{
+   background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    
+    display: flex;
+    flex-direction: row;
+
+    padding: 0;
+    margin: 0;
+}
+ {
+  
+}
+
     </style>
   </head>
   <body>
@@ -128,6 +278,131 @@
           </form>
         </div>
       </section>
+
+     
+       <section class="trending">
+        <h3>Trending Now</h3>
+    <div class="cards">
+      
+
+        <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">1</div>
+        </div>
+
+        <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">2</div>
+        </div>
+
+        <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">3</div>
+        </div>
+
+        <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">4</div>
+        </div>
+
+        <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">5</div>
+        </div>
+
+         <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">6</div>
+        </div>
+
+         <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">7</div>
+        </div>
+
+         <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">8</div>
+        </div>
+
+         <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">9</div>
+        </div>
+
+         <div class="card">
+            <img src="/box &shadow and image/movie 1.webp" alt="">
+            <div class="number">10</div>
+        </div>
+    </div>
+</section>
+
+<section class="reason">
+
+    <h3>More Reasons to Join</h3>
+
+    <div class="reason-container">
+
+        <div class="reason-card">
+            <h2>Enjoy on your TV</h2>
+            <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+          
+        </div>
+
+        <div class="reason-card">
+            <h2>Download your shows to watch offline</h2>
+            <p>Save your favorites easily and always have something to watch.</p>
+          
+        </div>
+
+        <div class="reason-card">
+            <h2>Watch everywhere</h2>
+            <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            
+        </div>
+
+        <div class="reason-card">
+            <h2>Create profiles for kids</h2>
+            <p>Send kids on adventures with their favorite characters in a space made just for them — free with your membership.</p>
+           
+        </div>
+
+    </div>
+
+</section>
+
+<section class="question">
+
+  <h3>Question or contact us?</h3>
+  <div class="first">
+    <p><a href="">FAQ</a></p>
+    <p><a href="">Investor Relations</a></p>
+    <p><a href="">Privacy</a></p>
+    <p><a href="">Speed Test</a></p>
+
+  </div>
+
+  <div class="second">
+   <p> <a href="">Help Center</a></p>
+    <p><a href="">Jobs</a></p>
+    <p><a href="">Cookie preferences</a></p>
+   <p> <a href="">Legal Notices</a></p>
+  </div>
+
+  <div class="third">
+   <p> <a href="">Accounts</a></p>
+   <p> <a href="">Ways to watch</a></p>
+   <p> <a href="">Corporate Information</a></p>
+   <p> <a href="">Only on Netflix</a></p>
+  </div><p></p>
+ 
+  <div class="fourth">
+    <p><a href="">Media Center</a></p>
+    <p><a href="">Terms of use</a></p>
+   <p> <a href="">Contact us</a></p>
+  </div>
+
+</section>
     </div>
   </body>
 </html>
