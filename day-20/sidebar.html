@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {}
+
+        .sidebar {
+            background-color: aqua;
+            height: 100vh;
+            width: 120px;
+            padding: 10px;
+            transform: translateX(-200px);
+            transition: transform 1s ease-in-out ;
+        }
+
+        li {
+            list-style-type: none;
+            margin-top: 5px;
+        }
+
+        #close{
+            color: red;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        #checkbox{
+            display: none;
+        }
+
+        #checkbox:checked ~.sidebar{
+            transform: translateX(0px);
+        }
+
+         #checkbox:checked ~ label{
+            display: none;
+         }
+
+        
+    </style>
+</head>
+
+<!-- 1.make the checkbox clickable while hamburger is clicked 
+ 
+2. if checkbox is clicked show thw sidebar
+
+3. click the X to close the sidebar-->
+
+
+<body>
+    <div class="container">
+        <input type="checkbox" id="checkbox">
+     <label for="checkbox">
+           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hamburger preview-icon"><path d="M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25"/><path d="M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2"/><path d="M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2"/><path d="m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2"/></svg>
+     </label>
+        <div class="sidebar">
+            <ul>
+             <label for="checkbox"><li id="close">X</li></label>
+                <Li>Home</Li>
+                <Li>About</Li>
+                <Li>Contact</Li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+</html>

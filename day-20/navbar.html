@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 20px;
+            background-color: rgb(22, 77, 77);
+            animation: hey 3s ease-in ;
+
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+        }
+
+        li {
+            list-style-type: none;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        @keyframes hey {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+
+            }
+
+            to {
+                transform: translate(0px);
+                opacity: 1;
+            }
+
+        }
+
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(93, 25, 25);
+            margin-top:20px ;
+             animation: box 2s 1s ease-in ;
+           
+        }
+
+        @keyframes box {
+            from{
+transform: translateX(-70px);
+opacity: 0;
+            }
+            to{
+transform: translate(0px);
+opacity: 1;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">LOGO
+        </div>
+
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <div class="box"></div>
+
+</body>
+
+</html>
