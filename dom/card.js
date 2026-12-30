@@ -1,23 +1,21 @@
 const main = document.querySelector(".main-container")
 
-function formatViews(views) {
-    if (views >= 1000000) {
-        return (views / 1000000).toFixed(1) + "M";
-    }
-    else if (views >= 1000) {
-        return (views / 1000).toFixed(1) + "K";
-    }
-    else {
-        return views;
-    }
-}
+
 function cardFn(title, image, channel, views,time){
+       let value
+    if(views>=1000 && views<1000000){
+        value = `${views/1000}K`
+    }else if (views>1000000){
+        value = `${views/1000000}M`
+    }else{
+        value = views
+    }
   main.innerHTML +=  ` <div class="container">
         <img src="${image}" alt="This is an image">
         <div class="text">
             <h3>${title} </h3>
             <p>${channel}</p>
-            <p class="no">${formatViews(views)},${time}</p>
+            <p class="no">${value},${time}</p>
 
         </div>
     </div>`   
