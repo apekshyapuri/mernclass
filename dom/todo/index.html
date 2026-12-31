@@ -4,16 +4,90 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        
+        }
+        
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            border: 2px solid black;
+            height: 77%;
+            width: 70;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            border-radius: 5px;
+            
+
+ }
+    form>input{
+        font-size: 22px;
+        padding: 10px;
+        border-radius: 5px;
+        outline: none;
+        border: 2px solid black;
+
+    }
+.content{
+    width: 100%;
+    margin-top: 10px;
+  
+    
+
+}
+ul::-webkit-scrollbar{
+    display: none;
+}
+ul{
+    border: 2px solid red;
+    height: 60vh;
+    overflow-x: scroll;
+  border-radius: 5px;
+}
+
+    ul li {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      padding: 5px 10px;
+      
+               
+    }
+    
+    #submit{
+        background-color: green;
+        color: aliceblue;
+        cursor: pointer;
+    }
+    #submit:active{
+        transform: scale(0.8);
+    }
+    .del{
+color: red;
+cursor: pointer;
+    }
+    </style>
 </head>
 <body>
     <div class="container">
         <form>
-            <input type="text">
-            <input type="submit" value="Add new Todo">
+            <input type="text" placeholder="Enter you todo titles">
+            <input type="submit" id="submit" value="Add new Todo">
         </form>
         <div class="content">
             <ul>
-                
+               
             </ul>
         </div>
     </div>
